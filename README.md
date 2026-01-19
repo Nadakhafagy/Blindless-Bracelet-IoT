@@ -1,38 +1,28 @@
-# Blindless Bracelet: An RFID-Based Navigation System 🦯
-**A wearable solution for self-independence and enhanced mobility for the visually impaired.**
+# Blindless Bracelet: RFID-Based Navigation 🦯
+**A low-cost, high-precision wearable for the visually impaired.**
 
 ---
 
-### 1. Project Overview
-In Egypt, approximately 1 million people are blind and 3 million are visually impaired. Current Electronic Travel Aids (ETAs) are often too expensive. This project utilizes **RFID technology** and **Arduino Nano** to create a low-cost, high-precision navigation system that provides real-time auditory feedback to the user.
+### 📝 Project at a Glance
+This system helps blind individuals navigate independently by "reading" their surroundings. Using RFID tags placed on buildings, the bracelet identifies the location and speaks to the user via an earphone (e.g., *"Hospital 5 meters ahead"*).
 
-### 2. How it Works (System Architecture)
-The system follows a specific procedural logic:
-1. **RFID Tags:** Placed on buildings/landmarks with unique codes.
-2. **RFID Reader (RC522):** Integrated into a leather bracelet to scan tags.
-3. **Arduino Nano:** Processes the tag signal.
-4. **DF Player & SD Card:** Retrieves specific voice notes associated with the tag (e.g., "Hospital 5 meters away").
-5. **Audio Output:** Auditory guidance delivered via earphones.
+### 🛠️ The Tech
+*   **Brain:** Arduino Nano
+*   **Sensors:** RFID RC522 + Passive Tags
+*   **Audio:** DF Player Mini + 8GB SD Card
+*   **Logic:** C++ / Arduino
 
-### 3. Technical Specifications & Materials
-- **Microcontroller:** Arduino Nano
-- **Sensors:** RFID RC522 Reader + RFID Tags
-- **Audio:** DF Player Mini + 8GB SD Card
-- **Power:** 9V Panasonic Battery (Calculated lifespan: ~27.7 hours)
-- **Casing:** Ergonomic leather bracelet (10x25 cm)
+### 📊 Performance Analysis
+- **High Accuracy:** 95% localization accuracy during field tests.
+- **Efficient Power:** 9V battery lasts ~27.7 hours of continuous use.
+- **Scientific Rigor:** Applied **Binomial Distribution** to validate sensor efficiency and read-speeds.
 
-### 4. Performance & Analysis
-Based on 3 stages of testing:
-- **Accuracy Rates:** 95% in Localization, 93% in Obstacle Detection, and 96% in Multilingual support.
-- **Read Speed:** Analyzed using a constant function $f(x) = 1$ if $x \le 1ms$, ensuring real-time identification.
-- **Mathematical Validation:** Applied Binomial distribution $P(x) = C(n, x) \cdot p^x \cdot q^{(n-x)}$ to calculate sensor efficiency at various inclinations.
+---
 
-### 5. Future Recommendations
-- Integration of **AI and Machine Learning** for dynamic environment response.
-- Replacing wired earphones with **Bluetooth/AirPods** for a more streamlined user experience.
+### 📂 Repository Contents
+*   `/Code`: Arduino sketch files (.ino).
+*   `/Design`: PCB schematics and prototype photos.
+*   `Project-Poster.pdf`: Full scientific research and data analysis.
 
-### 6. The Team
-- Nada Wagdy Abdalaziz
-- Mariem Khaled Mohamed
-- Manar Amer Eid
-*(Qena STEM School - 2024)*
+---
+*Developed by: Nada Wagdy, Mariem Khaled, & Manar Amer @ Qena STEM School (2024)*
